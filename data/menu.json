@@ -1,0 +1,318 @@
+{
+  "categories": [
+    {
+      "id": "starter",
+      "name": "STARTER",
+      "icon": "🔥",
+      "description": "Begin your fusion journey"
+    },
+    {
+      "id": "chicken",
+      "name": "CHICKEN",
+      "icon": "🍗",
+      "description": "Wok-tossed chicken perfection"
+    },
+    {
+      "id": "beef",
+      "name": "BEEF",
+      "icon": "🥩",
+      "description": "Premium cuts, bold flavors"
+    },
+    {
+      "id": "seafood",
+      "name": "SEA FOOD",
+      "icon": "🦐",
+      "description": "Ocean's finest, wok-kissed"
+    },
+    {
+      "id": "dumplings",
+      "name": "DUMPLINGS",
+      "icon": "🥟",
+      "description": "Handcrafted with love"
+    },
+    {
+      "id": "noodles",
+      "name": "NOODLES",
+      "icon": "🍜",
+      "description": "Stir-fried to perfection"
+    },
+    {
+      "id": "extra",
+      "name": "EXTRA",
+      "icon": "➕",
+      "description": "Complete your meal"
+    }
+  ],
+  "items": [
+    {
+      "id": "dynamite-prawn",
+      "name": "Dynamite Prawn",
+      "category": "starter",
+      "price": 950,
+      "description": "Crispy golden prawns drizzled with our signature spicy dynamite mayo sauce",
+      "image": "dynamite-prawn.jpg",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "dynamite-chicken",
+      "name": "Dynamite Chicken",
+      "category": "starter",
+      "price": 700,
+      "description": "Tender chicken bites coated in a fiery sweet chili dynamite glaze",
+      "image": "dynamite-chicken.jpg",
+      "badge": ""
+    },
+    {
+      "id": "butterfly-prawn",
+      "name": "Butterfly Prawn",
+      "category": "starter",
+      "price": 950,
+      "description": "Elegantly butterflied prawns, golden-fried to crispy perfection",
+      "image": "butterfly-prawn.jpg",
+      "badge": "Premium"
+    },
+    {
+      "id": "korean-fried-chicken",
+      "name": "Korean Fried Chicken",
+      "category": "starter",
+      "price": 700,
+      "description": "Double-fried chicken glazed with authentic Korean gochujang sauce",
+      "image": "korean-fried-chicken.jpg",
+      "badge": "Popular"
+    },
+    {
+      "id": "wok-on-fire-chicken",
+      "name": "Wok on Fire Chicken",
+      "category": "chicken",
+      "price": 900,
+      "description": "Flame-kissed chicken stir-fried with peppers in our signature wok fire sauce",
+      "image": "wok-fire-chicken.jpg",
+      "badge": "Chef's Special"
+    },
+    {
+      "id": "chicken-chilli-dry",
+      "name": "Chicken Chilli Dry",
+      "category": "chicken",
+      "price": 850,
+      "description": "Crispy chicken tossed with dried red chilies, garlic, and aromatic spices",
+      "image": "chicken-chilli-dry.jpg",
+      "badge": "Spicy"
+    },
+    {
+      "id": "thai-kung-pao",
+      "name": "Thai Style Kung Pao",
+      "category": "chicken",
+      "price": 850,
+      "description": "Thai-inspired kung pao with roasted peanuts, dried chilies, and Sichuan peppercorns",
+      "image": "kung-pao.png",
+      "badge": ""
+    },
+    {
+      "id": "manchurian-chicken",
+      "name": "Manchurian Chicken",
+      "category": "chicken",
+      "price": 800,
+      "description": "Indo-Chinese classic: chicken balls in a glossy, tangy manchurian gravy",
+      "image": "manchurian.png",
+      "badge": ""
+    },
+    {
+      "id": "sichuan-chicken",
+      "name": "Sichuan Chicken",
+      "category": "chicken",
+      "price": 800,
+      "description": "Numbing Sichuan peppercorns meet tender chicken in this bold, fiery dish",
+      "image": "sichuan-chicken.png",
+      "badge": ""
+    },
+    {
+      "id": "sweet-sour-chicken",
+      "name": "Sweet n Sour Chicken",
+      "category": "chicken",
+      "price": 800,
+      "description": "Crispy chicken in a vibrant sweet and tangy sauce with pineapple and bell peppers",
+      "image": "sweet-sour.png",
+      "badge": ""
+    },
+    {
+      "id": "kindo-chicken",
+      "name": "Kindo Chicken",
+      "category": "chicken",
+      "price": 800,
+      "description": "Our house special fusion-style chicken with a unique blend of Asian spices",
+      "image": "kindo.png",
+      "badge": ""
+    },
+    {
+      "id": "garlic-chicken",
+      "name": "Garlic Chicken",
+      "category": "chicken",
+      "price": 800,
+      "description": "Aromatic garlic-infused chicken stir-fried with fresh herbs and vegetables",
+      "image": "garlic-chicken.png",
+      "badge": ""
+    },
+    {
+      "id": "signature-beef",
+      "name": "Wok On Signature Beef",
+      "category": "beef",
+      "price": 1050,
+      "description": "Our crown jewel — premium beef wok-seared in a secret fusion marinade",
+      "image": "signature-beef.jpg",
+      "badge": "Signature"
+    },
+    {
+      "id": "mongolian-beef",
+      "name": "Mongolian Beef",
+      "category": "beef",
+      "price": 1000,
+      "description": "Tender beef strips in a sweet, savory Mongolian sauce with scallions",
+      "image": "mongolian-beef.jpg",
+      "badge": ""
+    },
+    {
+      "id": "beef-chilli-dry",
+      "name": "Beef Chilli Dry",
+      "category": "beef",
+      "price": 1000,
+      "description": "Wok-tossed beef with fiery dried chilies and capsicum in a smoky sauce",
+      "image": "beef-chilli.jpg",
+      "badge": "Spicy"
+    },
+    {
+      "id": "crispy-chilli-beef",
+      "name": "Crispy Chilli Beef",
+      "category": "beef",
+      "price": 1050,
+      "description": "Shatteringly crispy beef batons glazed in a sticky chili sauce",
+      "image": "crispy-beef.jpg",
+      "badge": ""
+    },
+    {
+      "id": "thai-fish-basil",
+      "name": "Thai Fish Basil",
+      "category": "seafood",
+      "price": 1050,
+      "description": "Fresh fish fillets wok-fried with Thai holy basil, chilies, and garlic",
+      "image": "thai-fish.jpg",
+      "badge": "Chef's Choice"
+    },
+    {
+      "id": "garlic-prawn",
+      "name": "Garlic Prawn",
+      "category": "seafood",
+      "price": 1050,
+      "description": "Juicy prawns sautéed in a rich garlic butter sauce with herbs",
+      "image": "garlic-prawn.jpg",
+      "badge": ""
+    },
+    {
+      "id": "sichuan-prawn",
+      "name": "Sichuan Prawn",
+      "category": "seafood",
+      "price": 1050,
+      "description": "Plump prawns in a numbing, fiery Sichuan peppercorn chili sauce",
+      "image": "sichuan-prawn.jpg",
+      "badge": ""
+    },
+    {
+      "id": "steam-dumplings",
+      "name": "Steam Dumplings",
+      "category": "dumplings",
+      "price": 550,
+      "description": "Delicate handmade dumplings steamed to juicy perfection",
+      "image": "steam-dumplings.jpg",
+      "badge": ""
+    },
+    {
+      "id": "korean-fried-dumplings",
+      "name": "Korean Fried Dumplings",
+      "category": "dumplings",
+      "price": 600,
+      "description": "Crispy pan-fried dumplings with a golden crust, Korean style",
+      "image": "fried-dumplings.jpg",
+      "badge": "Popular"
+    },
+    {
+      "id": "chowmein-chicken",
+      "name": "Chowmein - Chicken",
+      "category": "noodles",
+      "price": 800,
+      "description": "Classic stir-fried egg noodles with tender chicken and fresh vegetables",
+      "image": "chowmein.jpg",
+      "badge": ""
+    },
+    {
+      "id": "chowmein-beef",
+      "name": "Chowmein - Beef",
+      "category": "noodles",
+      "price": 900,
+      "description": "Classic stir-fried egg noodles with premium beef strips and vegetables",
+      "image": "chowmein.jpg",
+      "badge": ""
+    },
+    {
+      "id": "chowmein-combo",
+      "name": "Chowmein - Combo",
+      "category": "noodles",
+      "price": 1000,
+      "description": "The ultimate chowmein with both chicken and beef, loaded with vegetables",
+      "image": "chowmein.jpg",
+      "badge": "Best Value"
+    },
+    {
+      "id": "stirfry-chicken",
+      "name": "Stir Fry Noodles - Chicken",
+      "category": "noodles",
+      "price": 850,
+      "description": "Flat rice noodles wok-fried with chicken in a savory soy-based sauce",
+      "image": "stirfry.jpg",
+      "badge": ""
+    },
+    {
+      "id": "stirfry-beef",
+      "name": "Stir Fry Noodles - Beef",
+      "category": "noodles",
+      "price": 950,
+      "description": "Flat rice noodles wok-fried with premium beef in a savory soy-based sauce",
+      "image": "stirfry.jpg",
+      "badge": ""
+    },
+    {
+      "id": "stirfry-combo",
+      "name": "Stir Fry Noodles - Combo",
+      "category": "noodles",
+      "price": 1050,
+      "description": "Loaded stir fry noodles with both chicken and beef, the combo experience",
+      "image": "stirfry.jpg",
+      "badge": "Best Value"
+    },
+    {
+      "id": "fried-rice",
+      "name": "Fried Rice",
+      "category": "extra",
+      "price": 400,
+      "description": "Wok-fried jasmine rice with egg, vegetables, and soy sauce",
+      "image": "fried-rice.jpg",
+      "badge": ""
+    },
+    {
+      "id": "extra-sauce",
+      "name": "Extra Sauce",
+      "category": "extra",
+      "price": 100,
+      "description": "Additional serving of your chosen sauce",
+      "image": "sauce.jpg",
+      "badge": ""
+    },
+    {
+      "id": "extra-box",
+      "name": "Extra Box",
+      "category": "extra",
+      "price": 50,
+      "description": "Additional takeaway packaging box",
+      "image": "box.jpg",
+      "badge": ""
+    }
+  ]
+}

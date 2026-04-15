@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wok On - Fusion Cuisine. Order delicious Asian fusion food online. Premium wok-tossed dishes, handcrafted dumplings, and bold flavors. We Turn Wok On!">
+  <meta name="keywords" content="Wok On, Fusion Cuisine, Asian food, restaurant, food ordering, wok cooking">
+  <meta name="theme-color" content="#ff6b2b">
+  <title>Wok On - Fusion Cuisine | WE TURN WOK ON</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div id="app-loader">
+    <div class="loader-content">
+      <div class="loader-flame">🔥</div>
+      <h1 class="loader-title">WOK ON</h1>
+      <p class="loader-tagline">FUSION CUISINE</p>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand" id="nav-brand">
+        <span class="brand-icon">🔥</span>
+        <div class="brand-text">
+          <span class="brand-name">WOK ON</span>
+          <span class="brand-tagline">FUSION CUISINE</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#" class="nav-link active" data-page="home" id="nav-home">Home</a>
+        <a href="#" class="nav-link" data-page="menu" id="nav-menu">Menu</a>
+        <a href="#" class="nav-link" data-page="cart" id="nav-cart">
+          Cart
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <a href="#" class="nav-link nav-link-admin" data-page="admin" id="nav-admin">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Admin
+        </a>
+      </nav>
+      <button class="nav-cart-btn" id="mobile-cart-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="mobile-cart-badge" id="mobile-cart-badge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#" class="mobile-menu-link" data-page="home">Home</a>
+    <a href="#" class="mobile-menu-link" data-page="menu">Menu</a>
+    <a href="#" class="mobile-menu-link" data-page="cart">Cart</a>
+    <a href="#" class="mobile-menu-link mobile-admin-link" data-page="admin">🔐 Admin Panel</a>
+  </div>
+
+  <!-- =============== HOME PAGE =============== -->
+  <main id="page-home" class="page active">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-particles" id="hero-particles"></div>
+      <div class="hero-content">
+        <div class="hero-badge">🔥 Asian Fusion Restaurant</div>
+        <h1 class="hero-title">
+          <span class="hero-line-1">WOK</span>
+          <span class="hero-line-2">ON</span>
+        </h1>
+        <p class="hero-subtitle">FUSION CUISINE</p>
+        <p class="hero-tagline">"WE TURN WOK ON"</p>
+        <p class="hero-description">Where East meets West in every sizzling dish. Experience bold flavors, premium ingredients, and the art of wok cooking perfected over generations.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-glow" id="hero-order-btn">
+            <span>Order Now</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <button class="btn btn-outline" id="hero-menu-btn">
+            <span>View Menu</span>
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-number">30+</span>
+            <span class="hero-stat-label">Dishes</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">7</span>
+            <span class="hero-stat-label">Categories</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">4.9</span>
+            <span class="hero-stat-label">Rating ⭐</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-dish-ring">
+          <div class="ring-glow"></div>
+          <div class="hero-dish-main">🍜</div>
+          <div class="floating-dish fd-1">🥟</div>
+          <div class="floating-dish fd-2">🍗</div>
+          <div class="floating-dish fd-3">🦐</div>
+          <div class="floating-dish fd-4">🔥</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories Preview -->
+    <section class="home-categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">🔥 Our Menu</span>
+          <h2 class="section-title">Explore Our <span class="text-gradient">Categories</span></h2>
+          <p class="section-subtitle">From sizzling starters to hearty noodles, every dish is crafted with passion</p>
+        </div>
+        <div class="category-preview-grid" id="home-categories-grid">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Dishes -->
+    <section class="home-popular">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">⭐ Most Loved</span>
+          <h2 class="section-title">Popular <span class="text-gradient">Dishes</span></h2>
+          <p class="section-subtitle">Fan favorites that keep our customers coming back for more</p>
+        </div>
+        <div class="popular-grid" id="popular-grid">
+          <!-- Filled by JS -->
+        </div>
+        <div class="section-cta">
+          <button class="btn btn-primary btn-glow" id="view-full-menu-btn">View Full Menu</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============== MENU PAGE =============== -->
+  <main id="page-menu" class="page">
+    <section class="menu-page">
+      <div class="container">
+        <div class="menu-header">
+          <div class="section-header">
+            <span class="section-label">🍽️ Full Menu</span>
+            <h2 class="section-title">Our <span class="text-gradient">Menu</span></h2>
+          </div>
+          <div class="menu-search-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="text" id="menu-search" class="menu-search" placeholder="Search dishes...">
+          </div>
+        </div>
+        <!-- Category Tabs -->
+        <div class="category-tabs-wrap">
+          <div class="category-tabs" id="category-tabs">
+            <button class="cat-tab active" data-category="all">
+              <span class="cat-tab-icon">🍽️</span>
+              <span class="cat-tab-name">All</span>
+            </button>
+            <!-- Filled by JS -->
+          </div>
+        </div>
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- Filled by JS -->
+        </div>
+        <!-- No results -->
+        <div class="no-results" id="no-results" style="display:none;">
+          <div class="no-results-icon">🔍</div>
+          <h3>No dishes found</h3>
+          <p>Try a different search term</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============== CART PAGE =============== -->
+  <main id="page-cart" class="page">
+    <section class="cart-page">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">🛒 Your Order</span>
+          <h2 class="section-title">Shopping <span class="text-gradient">Cart</span></h2>
+        </div>
+
+        <!-- Empty Cart -->
+        <div class="cart-empty" id="cart-empty" style="display:none;">
+          <div class="cart-empty-icon">🛒</div>
+          <h3>Your cart is empty</h3>
+          <p>Add some delicious dishes from our menu!</p>
+          <button class="btn btn-primary btn-glow" id="cart-browse-btn">Browse Menu</button>
+        </div>
+
+        <!-- Cart Contents -->
+        <div class="cart-content" id="cart-content" style="display:none;">
+          <div class="cart-layout">
+            <div class="cart-items-section">
+              <div class="cart-items-header">
+                <h3>Cart Items</h3>
+                <button class="btn-text-danger" id="clear-cart-btn">Clear All</button>
+              </div>
+              <div class="cart-items-list" id="cart-items-list">
+                <!-- Filled by JS -->
+              </div>
+            </div>
+            <div class="cart-summary-section">
+              <div class="cart-summary-card">
+                <h3 class="summary-title">Order Summary</h3>
+                <div class="summary-row">
+                  <span>Subtotal</span>
+                  <span id="summary-subtotal">Rs. 0</span>
+                </div>
+                <div class="summary-row">
+                  <span>Tax (5%)</span>
+                  <span id="summary-tax">Rs. 0</span>
+                </div>
+                <div class="summary-row">
+                  <span>Delivery</span>
+                  <span id="summary-delivery">Rs. 0</span>
+                </div>
+                <div class="summary-row free-delivery-note" id="free-delivery-note" style="display:none;">
+                  <span>🎉 Free delivery on orders above Rs. 2000!</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row summary-total">
+                  <span>Total</span>
+                  <span id="summary-total">Rs. 0</span>
+                </div>
+                <button class="btn btn-primary btn-block btn-glow" id="checkout-btn">
+                  Proceed to Checkout
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <div class="checkout-section" id="checkout-section" style="display:none;">
+          <div class="checkout-layout">
+            <div class="checkout-form-wrap">
+              <h3>Delivery Details</h3>
+              <form id="checkout-form">
+                <div class="form-group">
+                  <label for="checkout-name">Full Name *</label>
+                  <input type="text" id="checkout-name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                  <label for="checkout-phone">Phone Number *</label>
+                  <input type="tel" id="checkout-phone" required placeholder="03XX-XXXXXXX">
+                </div>
+                <div class="form-group">
+                  <label for="checkout-address">Delivery Address</label>
+                  <textarea id="checkout-address" rows="3" placeholder="Full delivery address"></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-notes">Special Instructions</label>
+                  <textarea id="checkout-notes" rows="2" placeholder="Any special requests?"></textarea>
+                </div>
+                <div class="checkout-actions">
+                  <button type="button" class="btn btn-outline" id="back-to-cart-btn">Back to Cart</button>
+                  <button type="submit" class="btn btn-primary btn-glow" id="place-order-btn">
+                    🔥 Place Order
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="checkout-summary-wrap">
+              <div class="cart-summary-card">
+                <h3 class="summary-title">Order Summary</h3>
+                <div class="checkout-items-preview" id="checkout-items-preview">
+                  <!-- Filled by JS -->
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row summary-total">
+                  <span>Total</span>
+                  <span id="checkout-total">Rs. 0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============== ORDER CONFIRMATION MODAL =============== -->
+  <div class="modal-overlay" id="order-modal" style="display:none;">
+    <div class="modal-content order-success-modal">
+      <div class="success-animation">
+        <div class="success-circle">
+          <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+      </div>
+      <h2>Order Confirmed! 🎉</h2>
+      <p class="order-id-text">Order ID: <strong id="order-id-display">-</strong></p>
+      <p class="order-msg">Your food is being prepared with love. Thank you for choosing Wok On!</p>
+      <div class="order-modal-details" id="order-modal-details">
+        <!-- Filled by JS -->
+      </div>
+      <button class="btn btn-primary btn-glow" id="order-done-btn">Back to Menu</button>
+    </div>
+  </div>
+
+  <!-- =============== ADMIN PANEL PAGE =============== -->
+  <main id="page-admin" class="page">
+    <!-- Admin Login Screen -->
+    <section class="admin-login-page" id="admin-login-section">
+      <div class="admin-login-bg"></div>
+      <div class="admin-login-card">
+        <div class="admin-login-brand">
+          <span class="admin-login-flame">🔥</span>
+          <h2 class="admin-login-title">WOK ON</h2>
+          <p class="admin-login-subtitle">Admin Panel</p>
+        </div>
+        <form id="admin-login-form">
+          <div class="admin-form-group">
+            <label for="admin-username">Username</label>
+            <input type="text" id="admin-username" placeholder="Enter username" required autocomplete="username">
+          </div>
+          <div class="admin-form-group">
+            <label for="admin-password">Password</label>
+            <input type="password" id="admin-password" placeholder="Enter password" required autocomplete="current-password">
+          </div>
+          <div id="admin-login-error" class="admin-login-error" style="display:none;"></div>
+          <button type="submit" class="btn btn-primary btn-glow btn-block" id="admin-login-btn">Sign In</button>
+        </form>
+        <p class="admin-login-hint">Default: admin / admin123</p>
+      </div>
+    </section>
+
+    <!-- Admin Dashboard (hidden until login) -->
+    <section class="admin-dashboard" id="admin-dashboard-section" style="display:none;">
+      <!-- Admin Top Bar -->
+      <div class="admin-topbar">
+        <div class="container">
+          <div class="admin-topbar-inner">
+            <div class="admin-topbar-brand">
+              <span>🔥</span>
+              <strong>WOK ON</strong>
+              <span class="admin-topbar-divider">|</span>
+              <span class="admin-topbar-label">Admin Panel</span>
+            </div>
+            <button class="admin-logout-btn" id="admin-logout-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+              Logout
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Navigation Tabs -->
+      <div class="admin-tabs-wrap">
+        <div class="container">
+          <div class="admin-tabs" id="admin-tabs">
+            <button class="admin-tab active" data-admin-section="dashboard" id="admin-tab-dashboard">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+              Dashboard
+            </button>
+            <button class="admin-tab" data-admin-section="menu-mgmt" id="admin-tab-menu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M9 3v18M3 9h18"/></svg>
+              Menu
+            </button>
+            <button class="admin-tab" data-admin-section="orders-mgmt" id="admin-tab-orders">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+              Orders
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Content Area -->
+      <div class="container">
+        <!-- Dashboard Panel -->
+        <div class="admin-panel active" id="admin-panel-dashboard">
+          <div class="admin-panel-header">
+            <h2 class="admin-panel-title">Dashboard Overview</h2>
+            <button class="admin-refresh-btn" id="admin-refresh-dashboard">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+              Refresh
+            </button>
+          </div>
+
+          <div class="admin-stats-grid" id="admin-stats-grid">
+            <div class="admin-stat-card admin-stat-orange">
+              <div class="admin-stat-icon">📦</div>
+              <div class="admin-stat-info">
+                <div class="admin-stat-value" id="admin-stat-total-orders">0</div>
+                <div class="admin-stat-label">Total Orders</div>
+              </div>
+            </div>
+            <div class="admin-stat-card admin-stat-green">
+              <div class="admin-stat-icon">💰</div>
+              <div class="admin-stat-info">
+                <div class="admin-stat-value" id="admin-stat-revenue">Rs. 0</div>
+                <div class="admin-stat-label">Total Revenue</div>
+              </div>
+            </div>
+            <div class="admin-stat-card admin-stat-blue">
+              <div class="admin-stat-icon">🍽️</div>
+              <div class="admin-stat-info">
+                <div class="admin-stat-value" id="admin-stat-menu-items">0</div>
+                <div class="admin-stat-label">Menu Items</div>
+              </div>
+            </div>
+            <div class="admin-stat-card admin-stat-red">
+              <div class="admin-stat-icon">🚫</div>
+              <div class="admin-stat-info">
+                <div class="admin-stat-value" id="admin-stat-out-of-stock">0</div>
+                <div class="admin-stat-label">Out of Stock</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-dashboard-grid">
+            <div class="admin-dash-card">
+              <h3>Order Status Overview</h3>
+              <div class="admin-status-bars" id="admin-status-bars"></div>
+            </div>
+            <div class="admin-dash-card">
+              <h3>Quick Info</h3>
+              <div class="admin-quick-info">
+                <div class="admin-info-row"><span>Today's Orders</span><span class="admin-info-val" id="admin-stat-today">0</span></div>
+                <div class="admin-info-row"><span>Categories</span><span class="admin-info-val" id="admin-stat-categories">0</span></div>
+                <div class="admin-info-row"><span>Available Items</span><span class="admin-info-val" id="admin-stat-available">0</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Management Panel -->
+        <div class="admin-panel" id="admin-panel-menu-mgmt">
+          <div class="admin-panel-header">
+            <h2 class="admin-panel-title">Menu Management</h2>
+            <div class="admin-menu-filter-wrap">
+              <select id="admin-menu-category-filter" class="admin-filter-select">
+                <option value="all">All Categories</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="admin-table-wrap">
+            <table class="admin-table" id="admin-menu-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Category</th>
+                  <th>Price (Rs.)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="admin-menu-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Orders Management Panel -->
+        <div class="admin-panel" id="admin-panel-orders-mgmt">
+          <div class="admin-panel-header">
+            <h2 class="admin-panel-title">Order Management</h2>
+            <button class="admin-refresh-btn" id="admin-refresh-orders">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+              Refresh
+            </button>
+          </div>
+          <div class="admin-orders-list" id="admin-orders-list">
+            <div class="admin-empty-state">
+              <span class="admin-empty-icon">📦</span>
+              <p>No orders yet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Item Added Toast -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="brand-icon">🔥</span>
+          <div>
+            <strong>WOK ON</strong> - Fusion Cuisine
+            <br><small>"WE TURN WOK ON"</small>
+          </div>
+        </div>
+        <p class="footer-copy">© 2026 Wok On - Fusion Cuisine. All rights reserved.</p>
+        <p class="footer-credit">Built with ❤️ by <span class="credit-name">Mahar Ahmad Sarfraz</span></p>
+        <a href="#" class="footer-admin-link" data-page="admin" id="footer-admin-link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Admin Panel
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

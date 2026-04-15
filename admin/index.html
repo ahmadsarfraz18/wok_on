@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wok On Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div id="login-page" class="login-page">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="login-flame">🔥</span>
+        <h1>WOK ON</h1>
+        <p class="login-subtitle">Admin Panel</p>
+      </div>
+      <form id="login-form">
+        <div class="input-group">
+          <label for="login-username">Username</label>
+          <input type="text" id="login-username" placeholder="Enter username" required autocomplete="username">
+        </div>
+        <div class="input-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" placeholder="Enter password" required autocomplete="current-password">
+        </div>
+        <div id="login-error" class="login-error" style="display:none;"></div>
+        <button type="submit" class="btn-login" id="login-btn">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard -->
+  <div id="admin-app" class="admin-app" style="display:none;">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <span>🔥</span>
+        <div>
+          <strong>WOK ON</strong>
+          <small>Admin Panel</small>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="sidebar-link active" data-section="dashboard" id="nav-dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+          Dashboard
+        </a>
+        <a href="#" class="sidebar-link" data-section="menu" id="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M9 3v18M3 9h18"/></svg>
+          Menu Management
+        </a>
+        <a href="#" class="sidebar-link" data-section="orders" id="nav-orders">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          Orders
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout" id="logout-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Logout
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <div class="mobile-admin-header" id="mobile-admin-header">
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="mobile-brand">🔥 <strong>WOK ON</strong> Admin</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+
+      <!-- Dashboard Section -->
+      <section id="section-dashboard" class="admin-section active">
+        <div class="section-top">
+          <h1 class="page-title">Dashboard</h1>
+          <button class="btn-refresh" id="refresh-dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+            Refresh
+          </button>
+        </div>
+
+        <div class="stats-grid" id="stats-grid">
+          <div class="stat-card stat-orange">
+            <div class="stat-icon">📦</div>
+            <div class="stat-info">
+              <div class="stat-value" id="stat-total-orders">0</div>
+              <div class="stat-label">Total Orders</div>
+            </div>
+          </div>
+          <div class="stat-card stat-green">
+            <div class="stat-icon">💰</div>
+            <div class="stat-info">
+              <div class="stat-value" id="stat-revenue">Rs. 0</div>
+              <div class="stat-label">Total Revenue</div>
+            </div>
+          </div>
+          <div class="stat-card stat-blue">
+            <div class="stat-icon">🍽️</div>
+            <div class="stat-info">
+              <div class="stat-value" id="stat-menu-items">0</div>
+              <div class="stat-label">Menu Items</div>
+            </div>
+          </div>
+          <div class="stat-card stat-red">
+            <div class="stat-icon">🚫</div>
+            <div class="stat-info">
+              <div class="stat-value" id="stat-out-of-stock">0</div>
+              <div class="stat-label">Out of Stock</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="dash-card">
+            <h3>Order Status Overview</h3>
+            <div class="status-bars" id="status-bars">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+          <div class="dash-card">
+            <h3>Quick Info</h3>
+            <div class="quick-info">
+              <div class="info-row"><span>Today's Orders</span><span id="stat-today" class="info-val">0</span></div>
+              <div class="info-row"><span>Categories</span><span id="stat-categories" class="info-val">0</span></div>
+              <div class="info-row"><span>Available Items</span><span id="stat-available" class="info-val">0</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Management Section -->
+      <section id="section-menu" class="admin-section">
+        <div class="section-top">
+          <h1 class="page-title">Menu Management</h1>
+          <div class="menu-filter-wrap">
+            <select id="menu-category-filter" class="filter-select">
+              <option value="all">All Categories</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="menu-admin-table-wrap">
+          <table class="admin-table" id="menu-admin-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Price (Rs.)</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="menu-admin-tbody">
+              <!-- Filled by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Orders Section -->
+      <section id="section-orders" class="admin-section">
+        <div class="section-top">
+          <h1 class="page-title">Order Management</h1>
+          <button class="btn-refresh" id="refresh-orders">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+            Refresh
+          </button>
+        </div>
+
+        <div class="orders-list" id="orders-list">
+          <div class="empty-state">
+            <span class="empty-icon">📦</span>
+            <p>No orders yet</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Price Edit Modal -->
+  <div class="modal-overlay" id="price-modal" style="display:none;">
+    <div class="modal-box">
+      <h3>Edit Price</h3>
+      <p class="modal-item-name" id="price-modal-name">-</p>
+      <div class="input-group">
+        <label for="price-input">New Price (Rs.)</label>
+        <input type="number" id="price-input" min="1" step="1" placeholder="Enter new price">
+      </div>
+      <div class="modal-actions">
+        <button class="btn-cancel" id="price-cancel">Cancel</button>
+        <button class="btn-save" id="price-save">Save Price</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="admin-toast-container" id="admin-toast-container"></div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
